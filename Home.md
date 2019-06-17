@@ -25,7 +25,7 @@ In order to configure this project to work, one file, that is ignored by git, sh
 secrets.json
 
 
-``
+`
 {
   "Encryption": {
     "key": "random generated key for encryption"
@@ -39,7 +39,7 @@ secrets.json
     "password": "your email password",
     "fromaddress": "your email"
   }
-}
+}`
 ## Technologies
 This platform is developed using:
 * Visual Studio 2019 for Windows
