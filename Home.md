@@ -2,7 +2,9 @@
 This little platform is all about managing users and comics. How? Every user gets one list, he/she decides what he/she'll keep track of -- favorites, currently reading, plan to read or anything else (for now). Information about comic is based upon GoodReads, Wikipedia and MyAnimeList.net. The API is protected with JSON Web Token, and users must be logged in, in order to get access to data. So, all routes are protected, except one:
 
 
-`/api/auth`  which expects a json body: `{ "username" : "YourUserName" }` (for now)
+`/api/auth`  which expects a json body: `{ "username" : "YourUserName" }` 
+
+It is currently not possible to authenticate with your password due inability to compare hashed passwords. I'll work on that later.
 
 
 And that it how you get your access token.
