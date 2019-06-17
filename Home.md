@@ -13,7 +13,7 @@ And that it how you get your access token.
 
 ***
 
-**Read more about my API with examples on: _LINK WILL BE AVAILABLE SOON._**
+**Read more about my API with examples on:** https://chibi97.github.io/MyComicList-.NET-Core-App/
 
 ***
 
