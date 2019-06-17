@@ -24,51 +24,24 @@ In order to configure this project to work, one file, that is ignored by git, sh
 
 secrets.json
 
-
-`
-{
-
-
+`{
   "Encryption": {
-
-
     "key": "random generated key for encryption"
-
-
   },
-
-
   "Database": {
-
-
     "ConnectionString": 
-
-
 "Host=127.0.0.1;Database=database_name_here;Username=postgres_username_here;Password=postgres_password_here"
-
-
   },
-
-
   "Email": {
-
-
     "port": 587,
-
-
     "host": "smtp@gmail.com",
-
-
     "password": "your email password",
-
-
     "fromaddress": "your email"
-
-
   }
-
-
 }`
+
+
+And you are all set!
 
 ## Technologies
 This platform is developed using:
