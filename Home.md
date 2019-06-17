@@ -10,7 +10,7 @@ It is currently not possible to authenticate with your password due inability to
 And that it how you get your access token.
 
 
-Read more about my API with examples on: LINK
+**Read more about my API with examples on: _LINK WILL BE AVAILABLE SOON._**
 
 ## Project Architecture
 This project implements Onion architecture (known also like Command Pattern).
@@ -43,7 +43,7 @@ secrets.json
 }`
 
 
-And you are all set!
+You'll also need PostgreSQL installed globally on your machine. And you are all set!
 
 ## Technologies
 This platform is developed using:
