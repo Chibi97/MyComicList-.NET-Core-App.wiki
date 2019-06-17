@@ -45,10 +45,13 @@ And you are all set!
 
 ## Technologies
 This platform is developed using:
-* Visual Studio 2019 for Windows
-* DataGrip JetBrains
-* PostgreSQL
 * .NET Core and ASP.NET Core
 * Entity Framework Core
+* PostgreSQL
+* Visual Studio 2019 for Windows
+* DataGrip JetBrains
 * Git
 * Insomnia REST Client
+
+## Database design
+![](https://raw.githubusercontent.com/Chibi97/MyComicList-.NET-Core-App/master/Wiki/database.png)
