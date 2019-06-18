@@ -8,7 +8,7 @@ The API is protected with JSON Web Token, and users must be logged in, in order 
 It is currently not possible to authenticate with your password due inability to compare hashed passwords. I'll work on that later.
 
 
-And that it how you get your access token. Next, you should place the token in Authorization header of all other endpoints you are calling.
+And that it how you get your access token. Next, you should place the token in Authorization header of all other endpoints you are calling. All Update, Create and Delete routes are only accessible to admins, and almost all Get routes are accessible by both admins and users.
 
 ***
 
