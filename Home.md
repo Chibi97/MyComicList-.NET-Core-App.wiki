@@ -32,17 +32,19 @@ In order to configure this project to work, one file, that is ignored by git, sh
 
 secrets.json
 
-`{
+```
+{
   "Encryption": {
     "key": "random generated key for encryption"
-  }
+  },
   "Email": {
     "port": 587,
     "host": "smtp@gmail.com",
     "password": "your email password",
     "fromaddress": "your email"
   }
-}`
+}
+```
 
 
 You'll also need PostgreSQL installed globally on your machine. And you are all set!
