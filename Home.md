@@ -35,11 +35,7 @@ secrets.json
 `{
   "Encryption": {
     "key": "random generated key for encryption"
-  },
-  "Database": {
-    "ConnectionString": 
-"Host=127.0.0.1;Database=database_name_here;Username=postgres_username_here;Password=postgres_password_here"
-  },
+  }
   "Email": {
     "port": 587,
     "host": "smtp@gmail.com",
