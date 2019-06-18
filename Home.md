@@ -8,8 +8,7 @@ The API is protected with JSON Web Token, and users must be logged in, in order 
 It is currently not possible to authenticate with your password due inability to compare hashed passwords. I'll work on that later.
 
 
-And that it how you get your access token.
-
+And that it how you get your access token. Next, you should place the token in Authorization header of all other endpoints you are calling.
 
 ***
 
@@ -25,7 +24,7 @@ This project implements Onion architecture (known also like Command Pattern).
 * **MyComicList.Application** - Business Logic only dependent on Domain. Should database provider be switched, all shall contiune to work due to this clever abstraction.
 * **MyComicList.EFCommands** - Concrete implementation of ICommands for Entity Framework Core. This is where all queries are called. Should we decide to use, for example, no-sql database, we'd make NoSQLCommands layer, with its own DataAccess.
 * **MyComicList.API** - Application Programming Interface providing data in JSON format, dependent on every layer above mentioned. 
-* **MyComicList.Web_MVC** - MVC web application served with IIS Express, dependent on every layer above mentioned. 
+* **MyComicList.MVC** - MVC web application served with IIS Express, dependent on every layer above mentioned. 
 
 ## Set up
 In order to configure this project to work, one file, that is ignored by git, should be added in the root of API project:
@@ -57,5 +56,5 @@ This platform is developed using:
 * Git
 * Insomnia REST Client
 
-## Database design
+## Database schema
 ![](https://raw.githubusercontent.com/Chibi97/MyComicList-.NET-Core-App/master/Wiki/database.png)
