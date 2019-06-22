@@ -61,3 +61,14 @@ This platform is developed using:
 
 ## Database schema
 ![](https://raw.githubusercontent.com/Chibi97/MyComicList-.NET-Core-App/master/Wiki/database.png)
+
+## Additional information
+* Currently in this application one comic can have one picture. But, in order to build a scalable system, I've define one-to-many relationship between Comic and a picture. In the future, comics may easely have more pictures.
+
+* All validation is done with Data Annotations. I have also built my own validators to help me validate lists. You can check them out in `Application/CustomValidators`.
+
+* In order not to repeat code with pagination, I've made Paginate extension method on IQueryable interface. It's quite simple, you can check it in `Application/Helpers`.
+
+* In the same directory, `Application/Helpers`, you can find my custom Mapper. It helps me map DTO into Domain objects. Shoutout to internet community, I wouldn't be able to make it without you all.
+
+* You might be wondering why I've commented out method call with is supposed to send an email. I've had problems with it and I wasn't able to identify why mail service refused to cooperate. I'm pretty sure my code is right, but something is clearly missing. The class I'm talking about is `EFCommands/Users/EFAddUser.cs`.
