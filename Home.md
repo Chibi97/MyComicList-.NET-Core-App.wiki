@@ -70,5 +70,3 @@ This platform is developed using:
 * In order not to repeat code with pagination, I've made Paginate extension method on IQueryable interface. It's quite simple, you can check it in `Application/Helpers`.
 
 * In the same directory, `Application/Helpers`, you can find my custom Mapper. It helps me map DTO into Domain objects. Shoutout to internet community, I wouldn't be able to make it without you all.
-
-* You might be wondering why I've commented out method call with is supposed to send an email. I've had problems with it and I wasn't able to identify why mail service refused to cooperate. I'm pretty sure my code is right, but something is clearly missing. The class I'm talking about is `EFCommands/Users/EFAddUser.cs`.
