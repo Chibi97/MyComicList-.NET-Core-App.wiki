@@ -46,6 +46,18 @@ secrets.json
 }
 ```
 
+And the same "secrets.json" file, but containing only "Email" object in the root of MVC project:
+
+```
+{
+  "Email": {
+    "port": 587,
+    "host": "smtp.gmail.com",
+    "password": "your email password",
+    "fromaddress": "your email"
+  }
+}
+```
 
 You'll also need PostgreSQL installed globally on your machine. And you are all set!
 
