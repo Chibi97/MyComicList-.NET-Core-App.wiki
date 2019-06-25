@@ -1,4 +1,4 @@
-# Documentation for MyComicList ASP.NET Core API and MVC Web App
+# Documentation
 This little platform is all about managing users and comics. How? Every user gets one list, he/she decides what he/she'll keep track of -- favorites, currently reading, plan to read or anything else (for now). Information about comic is based upon GoodReads, Wikipedia and MyAnimeList.net. We keep track of genres, authors, publishers and few other things for Comics. _See database design scheme below._
 The API is protected with JSON Web Token, and users must be logged in, in order to get access to data. So, all routes are protected, except one:
 
@@ -39,7 +39,7 @@ secrets.json
   },
   "Email": {
     "port": 587,
-    "host": "smtp@gmail.com",
+    "host": "smtp.gmail.com",
     "password": "your email password",
     "fromaddress": "your email"
   }
