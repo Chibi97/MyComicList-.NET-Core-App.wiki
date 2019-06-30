@@ -25,7 +25,7 @@ And that it how you get your access token. Next, you should place the token in A
 
 ***
 
-**Read more about my API with examples on:** https://chibi97.github.io/MyComicList-.NET-Core-App/
+**Read more about my API with examples** [here](https://chibi97.github.io/MyComicList-.NET-Core-App/).
 
 > Important: all update endpoints have all of their fields optional (despite what you'll see on website above)!
 ***
