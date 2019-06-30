@@ -2,17 +2,7 @@
 This little platform is all about managing users and comics. How? Every user gets one list, he/she decides what he/she'll keep track of -- favorites, currently reading, plan to read or anything else. Information about comic is based upon GoodReads, Wikipedia and MyAnimeList.net. We keep track of genres, authors, publishers and few other things for Comics. _See database design scheme below._
 The API is protected with JSON Web Token, and users must be logged in, in order to get access to data. So, all routes are protected, except for logging in and registering:
 
-
-`/api/auth/login`  which expects a json body:
-
- ```
-{ 
-   "username" : "lukeSkywalker",
-   "password" : "forceIsStrong123!"
- }
-``` 
-
-`/api/auth/register`, like this:
+`/api/auth/register`, with a body like this:
  ```
 { 
    "username" : "darth_vader",
@@ -22,6 +12,14 @@ The API is protected with JSON Web Token, and users must be logged in, in order 
    "lastname: "Skywalker"
  }
 ```
+
+`/api/auth/login` 
+ ```
+{ 
+   "username" : "darth_vader",
+   "password" : "DarthVader123!"
+ }
+``` 
 
 And that it how you get your access token. Next, you should place the token in Authorization header of all other endpoints you are calling. All Update, Create and Delete routes are only accessible to administrators, and almost all Get routes are accessible by both admins and users.
 
