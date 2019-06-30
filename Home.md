@@ -1,14 +1,29 @@
 # Documentation
-This little platform is all about managing users and comics. How? Every user gets one list, he/she decides what he/she'll keep track of -- favorites, currently reading, plan to read or anything else (for now). Information about comic is based upon GoodReads, Wikipedia and MyAnimeList.net. We keep track of genres, authors, publishers and few other things for Comics. _See database design scheme below._
-The API is protected with JSON Web Token, and users must be logged in, in order to get access to data. So, all routes are protected, except one:
+This little platform is all about managing users and comics. How? Every user gets one list, he/she decides what he/she'll keep track of -- favorites, currently reading, plan to read or anything else. Information about comic is based upon GoodReads, Wikipedia and MyAnimeList.net. We keep track of genres, authors, publishers and few other things for Comics. _See database design scheme below._
+The API is protected with JSON Web Token, and users must be logged in, in order to get access to data. So, all routes are protected, except for logging in and registering:
 
 
-`/api/auth`  which expects a json body: `{ "username" : "YourUserName" }` 
+`/api/auth/login`  which expects a json body:
 
-It is currently not possible to authenticate with your password due inability to compare hashed passwords. I'll work on that later.
+ ```
+{ 
+   "username" : "lukeSkywalker",
+   "password" : "forceIsStrong123!"
+ }
+``` 
 
+`/api/auth/register`, like this:
+ ```
+{ 
+   "username" : "darth_vader",
+   "password" : "DarthVader123!",
+   "email" : "darthvader@gmail.com",
+   "firstname: "Anakin",
+   "lastname: "Skywalker"
+ }
+```
 
-And that it how you get your access token. Next, you should place the token in Authorization header of all other endpoints you are calling. All Update, Create and Delete routes are only accessible to admins, and almost all Get routes are accessible by both admins and users.
+And that it how you get your access token. Next, you should place the token in Authorization header of all other endpoints you are calling. All Update, Create and Delete routes are only accessible to administrators, and almost all Get routes are accessible by both admins and users.
 
 ***
 
@@ -24,7 +39,8 @@ This project implements Onion architecture (known also like Command Pattern).
 * **MyComicList.DataAccess** - Layer that contains Migrations and DbContext. This is the layer that communicates with a database provider (PostgreSQL).
 * **MyComicList.Application** - Business Logic only dependent on Domain. Should database provider be switched, all shall contiune to work due to this clever abstraction.
 * **MyComicList.EFCommands** - Concrete implementation of ICommands for Entity Framework Core. This is where all queries are called. Should we decide to use, for example, no-sql database, we'd make NoSQLCommands layer, with its own DataAccess.
-* **MyComicList.API** - Application Programming Interface providing data in JSON format, dependent on every layer above mentioned. 
+* **MyComicList.Shared** - Project with HTTP dll's that is responsible for services, like PasswordService, JWTService.. Both API and MVC use these services for authentication.
+* **MyComicList.API** - Application Programming Interface providing data in JSON format, dependent on every layer above mentioned.
 * **MyComicList.MVC** - MVC web application served with IIS Express, dependent on every layer above mentioned. 
 
 ## Set up
@@ -59,7 +75,12 @@ And the same "secrets.json" file, but containing only "Email" object in the root
 }
 ```
 
-You'll also need PostgreSQL installed globally on your machine. And you are all set!
+You'll also need PostgreSQL installed globally on your machine.
+
+Run:
+`dotnet ef database update`
+
+And you are all set!
 
 ## Technologies
 This platform is developed using:
